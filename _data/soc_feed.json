@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
-    "date": "Fri, 27 Nov 2026 22:30:00 GMT"
+    "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+    "date": "Sun, 29 Nov 2026 22:49:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
-    "date": "Fri, 27 Nov 2026 21:03:00 GMT"
+    "title": "AWS Certificate Manager announces Essentials and Pro plans",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+    "date": "Sun, 29 Nov 2026 22:30:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
-    "date": "Fri, 27 Nov 2026 19:00:00 GMT"
+    "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+    "date": "Sun, 29 Nov 2026 21:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
