@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-    "date": "Sun, 29 Nov 2026 22:49:00 GMT"
+    "title": "AWS Interconnect - last mile is now generally available with AT&T",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+    "date": "Mon, 30 Nov 2026 19:30:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Certificate Manager announces Essentials and Pro plans",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
-    "date": "Sun, 29 Nov 2026 22:30:00 GMT"
+    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+    "date": "Mon, 30 Nov 2026 06:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
-    "date": "Sun, 29 Nov 2026 21:00:00 GMT"
+    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+    "date": "Mon, 30 Nov 2026 02:51:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,6 +73,12 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS)",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks/",
+    "date": "Mon, 30 Nov 2026 18:06:26 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "VMware Cloud Foundation 9.1.2 の一般提供（GA）を開始",
     "link": "https://blogs.vmware.com/vmware-japan/2026/11/9-1-2-ga-release.html",
     "date": "Fri, 27 Nov 2026 02:40:26 +0000"
@@ -82,12 +88,6 @@
     "title": "Diagnostics for VMware Cloud Foundation Operations – Newest Findings",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/11/25/diagnostics-for-vmware-cloud-foundation-operations-newest-findings-3/",
     "date": "Wed, 25 Nov 2026 22:16:01 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "Building Enterprise AI Agents on VMware vSphere Kubernetes Service Part 2: Declarative Orchestration with kagent",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/11/25/running-kagent-on-vmware-vsphere-kubernetes-service/",
-    "date": "Wed, 25 Nov 2026 16:00:00 +0000"
   },
   {
     "source": "veeam_intel",
