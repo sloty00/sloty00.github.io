@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "AWS Interconnect - last mile is now generally available with AT&T",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-    "date": "Mon, 30 Nov 2026 19:30:00 GMT"
+    "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+    "date": "Tue, 01 Dec 2026 17:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-    "date": "Mon, 30 Nov 2026 06:00:00 GMT"
+    "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+    "date": "Tue, 01 Dec 2026 16:11:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-    "date": "Mon, 30 Nov 2026 02:51:00 GMT"
+    "title": "Introducing AWS Continuum for software supply chain (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+    "date": "Tue, 01 Dec 2026 16:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,39 +73,39 @@
   },
   {
     "source": "broadcom_vmware",
-    "title": "Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS)",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks/",
-    "date": "Mon, 30 Nov 2026 18:06:26 +0000"
+    "title": "The Ultimate Sandbox: Testing VMware Products with Hands-on Labs",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/01/the-ultimate-sandbox-testing-vmware-products-with-hands-on-labs/",
+    "date": "Tue, 01 Dec 2026 16:23:00 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "VMware Cloud Foundation 9.1.2 の一般提供（GA）を開始",
-    "link": "https://blogs.vmware.com/vmware-japan/2026/11/9-1-2-ga-release.html",
-    "date": "Fri, 27 Nov 2026 02:40:26 +0000"
+    "title": "VCF API, SDK and PowerCLI Updates with VCF 9.1.2 Release",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/01/vcf-api-sdk-and-powercli-updates-with-vcf-9-1-2-release/",
+    "date": "Tue, 01 Dec 2026 09:33:17 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Diagnostics for VMware Cloud Foundation Operations – Newest Findings",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/11/25/diagnostics-for-vmware-cloud-foundation-operations-newest-findings-3/",
-    "date": "Wed, 25 Nov 2026 22:16:01 +0000"
+    "title": "VMware Cloud Foundation 9.1.2 のフリートおよびインフラストラクチャ運用新機能",
+    "link": "https://blogs.vmware.com/vmware-japan/2026/12/vmware-cloud-foundation-9-1-2-newfleetandinfrafunc.html",
+    "date": "Tue, 01 Dec 2026 02:32:30 +0000"
   },
   {
     "source": "veeam_intel",
-    "title": "On-premises AI vs. cloud AI: The data protection trade-offs nobody budgets in",
-    "link": "https://www.veeam.com/blog/on-prem-ai-vs-cloud-ai.html",
-    "date": "Wed, 25 Nov 2026 15:32:21 +0000"
+    "title": "From data loss to business readiness: Prioritized Disaster Recovery for Microsoft 365",
+    "link": "https://www.veeam.com/blog/microsoft-365-prioritized-disaster-recovery.html",
+    "date": "Tue, 01 Dec 2026 14:05:29 +0000"
   },
   {
     "source": "veeam_intel",
-    "title": "Where data protection sits in an enterprise AI reference architecture",
-    "link": "https://www.veeam.com/blog/ai-reference-architecture-data-protection.html",
-    "date": "Wed, 25 Nov 2026 08:16:35 +0000"
+    "title": "Veeam Data Platform v13.2: Resilience That Scales, Recovery You Can Prove",
+    "link": "https://www.veeam.com/blog/veeam-data-platform-v13-2-whats-new.html",
+    "date": "Tue, 01 Dec 2026 14:02:54 +0000"
   },
   {
     "source": "veeam_intel",
-    "title": "Cut Microsoft 365 Audit Prep with Veeam Intelligent ResOps",
-    "link": "https://www.veeam.com/blog/veeam-intelligent-resops-microsoft-365-compliance.html",
-    "date": "Mon, 23 Nov 2026 14:59:37 +0000"
+    "title": "Veeam Data Platform v13.2 is here: Why the best time to upgrade is before you need to recover",
+    "link": "https://www.veeam.com/blog/veeam-data-platform-v13-2-upgrade.html",
+    "date": "Tue, 01 Dec 2026 12:59:56 +0000"
   },
   {
     "source": "hackerrank",
