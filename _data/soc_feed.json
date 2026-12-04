@@ -19,6 +19,12 @@
   },
   {
     "source": "sophos_ops",
+    "title": "AI and cryptography: What we know, what we don't, and what to do next",
+    "link": "https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do",
+    "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_ops",
     "title": "From assistance to authority: A CISO playbook on AI governance",
     "link": "https://www.sophos.com/en-us/blog/from-assistance-to-authority-a-ciso-playbook-on-ai-governance",
     "date": "Tue, 17 Nov 2026 00:00:00 GMT"
@@ -30,10 +36,10 @@
     "date": "Mon, 17 Aug 2026 00:00:00 GMT"
   },
   {
-    "source": "sophos_ops",
-    "title": "When AI doesn’t know the target is real",
-    "link": "https://www.sophos.com/en-us/blog/when-ai-doesnt-know-the-target-is-real",
-    "date": "Fri, 31 Jul 2026 00:00:00 GMT"
+    "source": "aws_news",
+    "title": "AWS Cloud WAN now supports Policy Dry Run",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "aws_news",
@@ -46,12 +52,6 @@
     "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
     "date": "Wed, 02 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
-    "date": "Wed, 02 Dec 2026 12:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,21 +73,21 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "VCF 9.1 VPC Networking, Part 4: VLAN Extension Under the Hood",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-9-1-vpc-networking-part-4-vlan-extension-under-the-hood/",
+    "date": "Fri, 04 Dec 2026 05:13:10 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
+    "title": "Build Custom Management Packs Without Writing Code in VCF Operations",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-operations-content-builder/",
+    "date": "Thu, 03 Dec 2026 19:17:25 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始",
     "link": "https://blogs.vmware.com/vmware-japan/2026/12/announcing-general-availability-of-vsan-native-s3-compatible-object-storage.html",
     "date": "Thu, 03 Dec 2026 01:46:21 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "Maximizing ROI: Modernize Infrastructure with VMware Cloud Foundation 9.1 and Intel Xeon 6",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/02/vcf-and-intel/",
-    "date": "Wed, 02 Dec 2026 16:23:00 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "The Ultimate Sandbox: Testing VMware Products with Hands-on Labs",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/01/the-ultimate-sandbox-testing-vmware-products-with-hands-on-labs/",
-    "date": "Tue, 01 Dec 2026 16:23:00 +0000"
   },
   {
     "source": "veeam_intel",
