@@ -37,6 +37,12 @@
   },
   {
     "source": "aws_news",
+    "title": "AWS Interconnect - last mile is now generally available with Megaport",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+    "date": "Fri, 04 Dec 2026 22:55:00 GMT"
+  },
+  {
+    "source": "aws_news",
     "title": "AWS Cloud WAN now supports Policy Dry Run",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
     "date": "Wed, 02 Dec 2026 20:00:00 GMT"
@@ -45,12 +51,6 @@
     "source": "aws_news",
     "title": "AWS Ops Agent code change risk analysis is now generally available",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-    "date": "Wed, 02 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
     "date": "Wed, 02 Dec 2026 16:00:00 GMT"
   },
   {
@@ -73,21 +73,21 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi",
+    "link": "https://blogs.vmware.com/load-balancing/2026/12/04/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi/",
+    "date": "Fri, 04 Dec 2026 22:38:26 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
+    "title": "Cryptography in VMware Cloud Foundation: An Update",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/04/post-quantum-cryptography-vcf-update/",
+    "date": "Fri, 04 Dec 2026 17:53:27 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "VCF 9.1 VPC Networking, Part 4: VLAN Extension Under the Hood",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-9-1-vpc-networking-part-4-vlan-extension-under-the-hood/",
     "date": "Fri, 04 Dec 2026 05:13:10 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "Build Custom Management Packs Without Writing Code in VCF Operations",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-operations-content-builder/",
-    "date": "Thu, 03 Dec 2026 19:17:25 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始",
-    "link": "https://blogs.vmware.com/vmware-japan/2026/12/announcing-general-availability-of-vsan-native-s3-compatible-object-storage.html",
-    "date": "Thu, 03 Dec 2026 01:46:21 +0000"
   },
   {
     "source": "veeam_intel",
