@@ -43,15 +43,15 @@
   },
   {
     "source": "aws_news",
-    "title": "AWS Cloud WAN now supports Policy Dry Run",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-    "date": "Wed, 02 Dec 2026 20:00:00 GMT"
+    "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+    "date": "Fri, 04 Dec 2026 21:43:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Ops Agent code change risk analysis is now generally available",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-    "date": "Wed, 02 Dec 2026 16:00:00 GMT"
+    "title": "AWS Cloud WAN now supports Policy Dry Run",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+    "date": "Wed, 02 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
