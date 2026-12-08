@@ -37,21 +37,27 @@
   },
   {
     "source": "aws_news",
-    "title": "AWS Interconnect - last mile is now generally available with Megaport",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-    "date": "Fri, 04 Dec 2026 22:55:00 GMT"
+    "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+    "date": "Mon, 07 Dec 2026 22:21:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-    "date": "Fri, 04 Dec 2026 21:43:00 GMT"
+    "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+    "date": "Mon, 07 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Cloud WAN now supports Policy Dry Run",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-    "date": "Wed, 02 Dec 2026 20:00:00 GMT"
+    "title": "AWS Quick introduces usage datasets for organization-wide observability",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+    "date": "Mon, 07 Dec 2026 19:00:00 GMT"
+  },
+  {
+    "source": "gcp_cloud",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "date": "Mon, 07 Dec 2026 18:00:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,10 +72,10 @@
     "date": "Tue, 17 Nov 2026 17:00:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Outpace automated cyber threats with security built for nonstop defense.",
-    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026/",
-    "date": "Mon, 16 Nov 2026 18:30:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect",
+    "link": "https://blogs.vmware.com/tanzu/12-16-open-source-data-under-pressure-maintainers-security-and-the-ai-effect/",
+    "date": "Mon, 07 Dec 2026 18:34:57 +0000"
   },
   {
     "source": "broadcom_vmware",
@@ -84,28 +90,22 @@
     "date": "Fri, 04 Dec 2026 17:53:27 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "VCF 9.1 VPC Networking, Part 4: VLAN Extension Under the Hood",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-9-1-vpc-networking-part-4-vlan-extension-under-the-hood/",
-    "date": "Fri, 04 Dec 2026 05:13:10 +0000"
+    "source": "veeam_intel",
+    "title": "Here’s to the people who made nothing happen",
+    "link": "https://www.veeam.com/blog/invisible-work-it-security-teams.html",
+    "date": "Mon, 07 Dec 2026 15:15:36 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "What the NSA’s post-quantum advisory means for your backups (and what it doesn’t)",
+    "link": "https://www.veeam.com/blog/nsa-post-quantum-advisory-backups.html",
+    "date": "Mon, 07 Dec 2026 13:53:05 +0000"
   },
   {
     "source": "veeam_intel",
     "title": "Your ATO assumes Kubernetes recovery works. Can your mission owners prove it?",
     "link": "https://www.veeam.com/blog/kubernetes-restore-testing-ato.html",
     "date": "Thu, 03 Dec 2026 07:43:08 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Veeam Data Platform v13.2 Advances Protection for Red Hat OpenShift Virtualization",
-    "link": "https://www.veeam.com/blog/openshift-vm-protection-v13-2.html",
-    "date": "Thu, 03 Dec 2026 07:38:57 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Clean room recovery in Azure, straight from Veeam Data Cloud Vault",
-    "link": "https://www.veeam.com/blog/azure-clean-room-recovery.html",
-    "date": "Wed, 02 Dec 2026 15:35:51 +0000"
   },
   {
     "source": "hackerrank",
