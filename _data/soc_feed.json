@@ -1,6 +1,12 @@
 [
   {
     "source": "sophos_threat",
+    "title": "Agentic AI framework drives web application attack",
+    "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
+    "date": "Tue, 08 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_threat",
     "title": "Access granted: Backstage at an ARTEX financial campaign",
     "link": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
     "date": "Wed, 02 Dec 2026 00:00:00 GMT"
@@ -10,12 +16,6 @@
     "title": "Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)",
     "link": "https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell",
     "date": "Mon, 23 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "sophos_threat",
-    "title": "Patches released for critical ‘NGINX2Root’ vulnerabilities",
-    "link": "https://www.sophos.com/en-us/blog/patches-released-for-critical-nginx2root-vulnerabilities",
-    "date": "Wed, 18 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "sophos_ops",
@@ -37,21 +37,27 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
-    "date": "Mon, 07 Dec 2026 22:21:00 GMT"
+    "title": "Amazon Connect Customer supports information extraction for customer emails",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+    "date": "Tue, 08 Dec 2026 20:15:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-    "date": "Mon, 07 Dec 2026 20:00:00 GMT"
+    "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+    "date": "Tue, 08 Dec 2026 17:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Quick introduces usage datasets for organization-wide observability",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-    "date": "Mon, 07 Dec 2026 19:00:00 GMT"
+    "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+    "date": "Tue, 08 Dec 2026 17:00:00 GMT"
+  },
+  {
+    "source": "gcp_cloud",
+    "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+    "link": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+    "date": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,28 +72,28 @@
     "date": "Thu, 19 Nov 2026 17:00:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Anyone can create a personal avatar of themselves in Google Vids, at no cost.",
-    "link": "https://blog.google/products-and-platforms/products/workspace/vids-personal-avatars-no-cost/",
-    "date": "Tue, 17 Nov 2026 17:00:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "VCF Memory Tiering: What Savings Could it Deliver in Your Environment?",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment/",
+    "date": "Tue, 08 Dec 2026 17:35:06 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect",
-    "link": "https://blogs.vmware.com/tanzu/12-16-open-source-data-under-pressure-maintainers-security-and-the-ai-effect/",
-    "date": "Mon, 07 Dec 2026 18:34:57 +0000"
+    "title": "Introducing the VCF Recovery Coordinator",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
+    "date": "Tue, 08 Dec 2026 10:24:04 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi",
-    "link": "https://blogs.vmware.com/load-balancing/2026/12/04/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi/",
-    "date": "Fri, 04 Dec 2026 22:38:26 +0000"
+    "title": "パブリッククラウドを超えて：セルフサービス型プライベートクラウドの現実解としてネイティブ S3 オブジェクトストレージを提供",
+    "link": "https://blogs.vmware.com/vmware-japan/2026/12/beyond-the-public-cloud-delivering-native-s3-object-storage-as-a-self-service-private-cloud-reality.html",
+    "date": "Tue, 08 Dec 2026 04:59:44 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "Cryptography in VMware Cloud Foundation: An Update",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/04/post-quantum-cryptography-vcf-update/",
-    "date": "Fri, 04 Dec 2026 17:53:27 +0000"
+    "source": "veeam_intel",
+    "title": "Recon for Veeam Infrastructure: Broader threat detection across your critical systems",
+    "link": "https://www.veeam.com/blog/recon-veeam-infrastructure-whats-new.html",
+    "date": "Tue, 08 Dec 2026 15:24:41 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "What the NSA’s post-quantum advisory means for your backups (and what it doesn’t)",
     "link": "https://www.veeam.com/blog/nsa-post-quantum-advisory-backups.html",
     "date": "Mon, 07 Dec 2026 13:53:05 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Your ATO assumes Kubernetes recovery works. Can your mission owners prove it?",
-    "link": "https://www.veeam.com/blog/kubernetes-restore-testing-ato.html",
-    "date": "Thu, 03 Dec 2026 07:43:08 +0000"
   },
   {
     "source": "hackerrank",
