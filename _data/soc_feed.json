@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon Connect Customer supports information extraction for customer emails",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
-    "date": "Tue, 08 Dec 2026 20:15:00 GMT"
+    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+    "date": "Tue, 08 Dec 2026 23:30:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
-    "date": "Tue, 08 Dec 2026 17:00:00 GMT"
+    "title": "Account Resolution Center is now available in AWS Support",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+    "date": "Tue, 08 Dec 2026 23:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
-    "date": "Tue, 08 Dec 2026 17:00:00 GMT"
+    "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+    "date": "Tue, 08 Dec 2026 23:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,21 +73,27 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum",
+    "link": "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum/",
+    "date": "Wed, 09 Dec 2026 00:00:00 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
+    "title": "Advancing Post-Quantum Cryptography readiness across VMware Tanzu and TrueSource offerings",
+    "link": "https://blogs.vmware.com/tanzu/advancing-post-quantum-cryptography-readiness-across-vmware-tanzu-and-truesource-offerings/",
+    "date": "Tue, 08 Dec 2026 23:54:11 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "VCF Memory Tiering: What Savings Could it Deliver in Your Environment?",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment/",
     "date": "Tue, 08 Dec 2026 17:35:06 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "Introducing the VCF Recovery Coordinator",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
-    "date": "Tue, 08 Dec 2026 10:24:04 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "パブリッククラウドを超えて：セルフサービス型プライベートクラウドの現実解としてネイティブ S3 オブジェクトストレージを提供",
-    "link": "https://blogs.vmware.com/vmware-japan/2026/12/beyond-the-public-cloud-delivering-native-s3-object-storage-as-a-self-service-private-cloud-reality.html",
-    "date": "Tue, 08 Dec 2026 04:59:44 +0000"
+    "source": "veeam_intel",
+    "title": "What is Veeam Explorer? Granular recovery for Microsoft apps",
+    "link": "https://www.veeam.com/blog/veeam-explorers-microsoft-recovery.html",
+    "date": "Wed, 09 Dec 2026 07:49:56 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "Here’s to the people who made nothing happen",
     "link": "https://www.veeam.com/blog/invisible-work-it-security-teams.html",
     "date": "Mon, 07 Dec 2026 15:15:36 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "What the NSA’s post-quantum advisory means for your backups (and what it doesn’t)",
-    "link": "https://www.veeam.com/blog/nsa-post-quantum-advisory-backups.html",
-    "date": "Mon, 07 Dec 2026 13:53:05 +0000"
   },
   {
     "source": "hackerrank",
