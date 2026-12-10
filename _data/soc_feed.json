@@ -1,21 +1,21 @@
 [
   {
     "source": "sophos_threat",
+    "title": "An Inkling that looped transformers change the game for Mini Thinking Machines",
+    "link": "https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines",
+    "date": "Wed, 09 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_threat",
+    "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
+    "link": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+    "date": "Wed, 09 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_threat",
     "title": "Agentic AI framework drives web application attack",
     "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
     "date": "Tue, 08 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "sophos_threat",
-    "title": "Access granted: Backstage at an ARTEX financial campaign",
-    "link": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
-    "date": "Wed, 02 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "sophos_threat",
-    "title": "Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)",
-    "link": "https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell",
-    "date": "Mon, 23 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "sophos_ops",
@@ -37,21 +37,27 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-    "date": "Tue, 08 Dec 2026 23:30:00 GMT"
+    "title": "You can now talk with AWS Quick (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+    "date": "Wed, 09 Dec 2026 18:44:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Account Resolution Center is now available in AWS Support",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
-    "date": "Tue, 08 Dec 2026 23:00:00 GMT"
+    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+    "date": "Wed, 09 Dec 2026 18:06:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
-    "date": "Tue, 08 Dec 2026 23:00:00 GMT"
+    "title": "AWS Transform now validates modernized .NET applications (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+    "date": "Wed, 09 Dec 2026 17:00:00 GMT"
+  },
+  {
+    "source": "gcp_cloud",
+    "title": "Bringing the Gemini agent to businesses everywhere",
+    "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "date": "Wed, 09 Dec 2026 14:30:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,10 +72,10 @@
     "date": "Mon, 07 Dec 2026 18:00:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Small businesses, big results: How teams scale with AI",
-    "link": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories/",
-    "date": "Thu, 19 Nov 2026 17:00:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
+    "date": "Wed, 09 Dec 2026 09:29:30 +0000"
   },
   {
     "source": "broadcom_vmware",
@@ -84,28 +90,22 @@
     "date": "Tue, 08 Dec 2026 23:54:11 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "VCF Memory Tiering: What Savings Could it Deliver in Your Environment?",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment/",
-    "date": "Tue, 08 Dec 2026 17:35:06 +0000"
+    "source": "veeam_intel",
+    "title": "What Microsoft 365 Backup Can’t Tell You About Your Data",
+    "link": "https://www.veeam.com/blog/microsoft-365-data-readiness.html",
+    "date": "Wed, 09 Dec 2026 15:24:35 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "Resilience inside your security stack: Veeam’s Q4 Innovation Pulse",
+    "link": "https://www.veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html",
+    "date": "Wed, 09 Dec 2026 14:00:31 +0000"
   },
   {
     "source": "veeam_intel",
     "title": "What is Veeam Explorer? Granular recovery for Microsoft apps",
     "link": "https://www.veeam.com/blog/veeam-explorers-microsoft-recovery.html",
     "date": "Wed, 09 Dec 2026 07:49:56 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Recon for Veeam Infrastructure: Broader threat detection across your critical systems",
-    "link": "https://www.veeam.com/blog/recon-veeam-infrastructure-whats-new.html",
-    "date": "Tue, 08 Dec 2026 15:24:41 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Here’s to the people who made nothing happen",
-    "link": "https://www.veeam.com/blog/invisible-work-it-security-teams.html",
-    "date": "Mon, 07 Dec 2026 15:15:36 +0000"
   },
   {
     "source": "hackerrank",
