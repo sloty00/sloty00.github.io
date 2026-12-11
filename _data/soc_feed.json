@@ -37,21 +37,27 @@
   },
   {
     "source": "aws_news",
-    "title": "You can now talk with AWS Quick (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-    "date": "Wed, 09 Dec 2026 18:44:00 GMT"
+    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+    "date": "Thu, 10 Dec 2026 21:22:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-    "date": "Wed, 09 Dec 2026 18:06:00 GMT"
+    "title": "AWS Quick is now available in the South America (São Paulo) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+    "date": "Thu, 10 Dec 2026 19:57:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Transform now validates modernized .NET applications (Preview)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-    "date": "Wed, 09 Dec 2026 17:00:00 GMT"
+    "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+    "date": "Thu, 10 Dec 2026 19:52:00 GMT"
+  },
+  {
+    "source": "gcp_cloud",
+    "title": "Accurate, robust transcription for real-world audio",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "date": "Thu, 10 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,28 +72,28 @@
     "date": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "date": "Mon, 07 Dec 2026 18:00:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work/",
+    "date": "Thu, 10 Dec 2026 21:03:48 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
-    "date": "Wed, 09 Dec 2026 09:29:30 +0000"
+    "title": "Run AI workloads on VMware vSphere Kubernetes Service with the GPU Operator Add-On",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/run-ai-workloads-on-vmware-vsphere-kubernetes-service-with-the-gpu-operator-add-on/",
+    "date": "Thu, 10 Dec 2026 11:41:36 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum",
-    "link": "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum/",
-    "date": "Wed, 09 Dec 2026 00:00:00 +0000"
+    "title": "Seeing Inside the VCF Virtual Network: The Datapath Troubleshooting Agent",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/seeing-inside-the-vcf-virtual-network-the-datapath-troubleshooting-agent/",
+    "date": "Thu, 10 Dec 2026 08:15:08 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "Advancing Post-Quantum Cryptography readiness across VMware Tanzu and TrueSource offerings",
-    "link": "https://blogs.vmware.com/tanzu/advancing-post-quantum-cryptography-readiness-across-vmware-tanzu-and-truesource-offerings/",
-    "date": "Tue, 08 Dec 2026 23:54:11 +0000"
+    "source": "veeam_intel",
+    "title": "Compromise must be assumed: lessons from the latest wave of cyber incidents in Asia Pacific",
+    "link": "https://www.veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html",
+    "date": "Thu, 10 Dec 2026 16:30:20 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "Resilience inside your security stack: Veeam’s Q4 Innovation Pulse",
     "link": "https://www.veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html",
     "date": "Wed, 09 Dec 2026 14:00:31 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "What is Veeam Explorer? Granular recovery for Microsoft apps",
-    "link": "https://www.veeam.com/blog/veeam-explorers-microsoft-recovery.html",
-    "date": "Wed, 09 Dec 2026 07:49:56 +0000"
   },
   {
     "source": "hackerrank",
