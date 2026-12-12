@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-    "date": "Thu, 10 Dec 2026 21:22:00 GMT"
+    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+    "date": "Fri, 11 Dec 2026 18:54:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Quick is now available in the South America (São Paulo) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-    "date": "Thu, 10 Dec 2026 19:57:00 GMT"
+    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+    "date": "Fri, 11 Dec 2026 16:56:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-    "date": "Thu, 10 Dec 2026 19:52:00 GMT"
+    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+    "date": "Fri, 11 Dec 2026 15:58:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,39 +73,39 @@
   },
   {
     "source": "broadcom_vmware",
-    "title": "Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work/",
-    "date": "Thu, 10 Dec 2026 21:03:48 +0000"
+    "title": "VCF Breakroom Chats | Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes Service (VKS)",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks/",
+    "date": "Sat, 12 Dec 2026 03:32:30 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Run AI workloads on VMware vSphere Kubernetes Service with the GPU Operator Add-On",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/run-ai-workloads-on-vmware-vsphere-kubernetes-service-with-the-gpu-operator-add-on/",
-    "date": "Thu, 10 Dec 2026 11:41:36 +0000"
+    "title": "VCF Delivers Native Kubernetes and Agentic AI on the Infrastructure You Already Own",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-delivers-native-kubernetes-and-agentic-ai-on-the-infrastructure-you-already-own/",
+    "date": "Fri, 11 Dec 2026 20:54:04 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Seeing Inside the VCF Virtual Network: The Datapath Troubleshooting Agent",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/seeing-inside-the-vcf-virtual-network-the-datapath-troubleshooting-agent/",
-    "date": "Thu, 10 Dec 2026 08:15:08 +0000"
+    "title": "Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/simplifying-kubernetes-deployment-with-vmware-vsphere-kubernetes-service-quickstart/",
+    "date": "Fri, 11 Dec 2026 10:14:04 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "Keep your agents close, your data closer: 5 resolutions for data & AI trust in 2027",
+    "link": "https://www.veeam.com/blog/data-ai-trust-resolutions-2027.html",
+    "date": "Fri, 11 Dec 2026 16:50:40 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "Microsoft + Veeam: Building Microsoft 365 resilience for the AI Era",
+    "link": "https://www.veeam.com/blog/microsoft-veeam-microsoft-365-resilience.html",
+    "date": "Fri, 11 Dec 2026 16:23:18 +0000"
   },
   {
     "source": "veeam_intel",
     "title": "Compromise must be assumed: lessons from the latest wave of cyber incidents in Asia Pacific",
     "link": "https://www.veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html",
     "date": "Thu, 10 Dec 2026 16:30:20 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "What Microsoft 365 Backup Can’t Tell You About Your Data",
-    "link": "https://www.veeam.com/blog/microsoft-365-data-readiness.html",
-    "date": "Wed, 09 Dec 2026 15:24:35 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Resilience inside your security stack: Veeam’s Q4 Innovation Pulse",
-    "link": "https://www.veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html",
-    "date": "Wed, 09 Dec 2026 14:00:31 +0000"
   },
   {
     "source": "hackerrank",
