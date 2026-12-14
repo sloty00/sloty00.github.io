@@ -73,6 +73,12 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "Less Toil, More Control: How GPCC Automates Reports, Purges, and Skew Diagnostics",
+    "link": "https://blogs.vmware.com/tanzu/less-toil-more-control-how-gpcc-automates-reports-purges-and-skew-diagnostics/",
+    "date": "Mon, 14 Dec 2026 00:00:00 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "VCF Breakroom Chats | Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes Service (VKS)",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks/",
     "date": "Sat, 12 Dec 2026 03:32:30 +0000"
@@ -82,12 +88,6 @@
     "title": "VCF Delivers Native Kubernetes and Agentic AI on the Infrastructure You Already Own",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-delivers-native-kubernetes-and-agentic-ai-on-the-infrastructure-you-already-own/",
     "date": "Fri, 11 Dec 2026 20:54:04 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/simplifying-kubernetes-deployment-with-vmware-vsphere-kubernetes-service-quickstart/",
-    "date": "Fri, 11 Dec 2026 10:14:04 +0000"
   },
   {
     "source": "veeam_intel",
