@@ -19,6 +19,12 @@
   },
   {
     "source": "sophos_ops",
+    "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
+    "link": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+    "date": "Wed, 09 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_ops",
     "title": "AI and cryptography: What we know, what we don't, and what to do next",
     "link": "https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do",
     "date": "Thu, 03 Dec 2026 00:00:00 GMT"
@@ -30,28 +36,22 @@
     "date": "Tue, 17 Nov 2026 00:00:00 GMT"
   },
   {
-    "source": "sophos_ops",
-    "title": "Hunting the Undead: Accelerating NetNTLMv1 Lookups Without GPUs",
-    "link": "https://www.sophos.com/en-us/blog/accelerating-netntlmv1-lookups-without-gpus",
-    "date": "Mon, 17 Aug 2026 00:00:00 GMT"
+    "source": "aws_news",
+    "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+    "date": "Mon, 14 Dec 2026 22:31:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-    "date": "Fri, 11 Dec 2026 18:54:00 GMT"
+    "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+    "date": "Mon, 14 Dec 2026 19:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
-    "date": "Fri, 11 Dec 2026 16:56:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-    "date": "Fri, 11 Dec 2026 15:58:00 GMT"
+    "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+    "date": "Mon, 14 Dec 2026 18:23:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,21 +73,27 @@
   },
   {
     "source": "broadcom_vmware",
-    "title": "Less Toil, More Control: How GPCC Automates Reports, Purges, and Skew Diagnostics",
-    "link": "https://blogs.vmware.com/tanzu/less-toil-more-control-how-gpcc-automates-reports-purges-and-skew-diagnostics/",
-    "date": "Mon, 14 Dec 2026 00:00:00 +0000"
+    "title": "VCFにおける耐量子計算機暗号（PQC）：最新アップデート",
+    "link": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-cryptography-vcf-update.html",
+    "date": "Tue, 15 Dec 2026 05:59:31 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "VCF Breakroom Chats | Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes Service (VKS)",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks/",
-    "date": "Sat, 12 Dec 2026 03:32:30 +0000"
+    "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
+    "date": "Mon, 14 Dec 2026 12:38:25 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "VCF Delivers Native Kubernetes and Agentic AI on the Infrastructure You Already Own",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-delivers-native-kubernetes-and-agentic-ai-on-the-infrastructure-you-already-own/",
-    "date": "Fri, 11 Dec 2026 20:54:04 +0000"
+    "title": "Get the Green Light for VMware Explore 2027: Your Ready-to-Send Justification Kit",
+    "link": "https://blogs.vmware.com/explore/convince-your-manager/",
+    "date": "Mon, 14 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "It’s that time of year again! Nominations for the Vanguard program are now open",
+    "link": "https://www.veeam.com/blog/veeam-vanguard-2027-applications.html",
+    "date": "Mon, 14 Dec 2026 07:00:00 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "Microsoft + Veeam: Building Microsoft 365 resilience for the AI Era",
     "link": "https://www.veeam.com/blog/microsoft-veeam-microsoft-365-resilience.html",
     "date": "Fri, 11 Dec 2026 16:23:18 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Compromise must be assumed: lessons from the latest wave of cyber incidents in Asia Pacific",
-    "link": "https://www.veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html",
-    "date": "Thu, 10 Dec 2026 16:30:20 +0000"
   },
   {
     "source": "hackerrank",
