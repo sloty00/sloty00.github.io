@@ -1,6 +1,12 @@
 [
   {
     "source": "sophos_threat",
+    "title": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
+    "link": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink",
+    "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_threat",
     "title": "An Inkling that looped transformers change the game for Mini Thinking Machines",
     "link": "https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines",
     "date": "Wed, 09 Dec 2026 00:00:00 GMT"
@@ -10,12 +16,6 @@
     "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
     "link": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
     "date": "Wed, 09 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "sophos_threat",
-    "title": "Agentic AI framework drives web application attack",
-    "link": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
-    "date": "Tue, 08 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "sophos_ops",
@@ -37,21 +37,27 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
-    "date": "Mon, 14 Dec 2026 22:31:00 GMT"
+    "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+    "date": "Tue, 15 Dec 2026 22:56:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-    "date": "Mon, 14 Dec 2026 19:00:00 GMT"
+    "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+    "date": "Tue, 15 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
-    "date": "Mon, 14 Dec 2026 18:23:00 GMT"
+    "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+    "date": "Tue, 15 Dec 2026 19:16:00 GMT"
+  },
+  {
+    "source": "gcp_cloud",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "date": "Tue, 15 Dec 2026 21:00:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,46 +72,40 @@
     "date": "Wed, 09 Dec 2026 14:30:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
-    "link": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
-    "date": "Tue, 08 Dec 2026 17:00:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
+    "link": "https://blogs.vmware.com/load-balancing/2026/12/15/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend/",
+    "date": "Tue, 15 Dec 2026 22:41:40 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "VCFにおける耐量子計算機暗号（PQC）：最新アップデート",
-    "link": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-cryptography-vcf-update.html",
-    "date": "Tue, 15 Dec 2026 05:59:31 +0000"
+    "title": "Event-Driven Security Automation: Enhancing Workload Security in the AI Era",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/event-driven-security-automation-enhancing-workload-security-in-the-ai-era/",
+    "date": "Tue, 15 Dec 2026 20:59:55 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
-    "date": "Mon, 14 Dec 2026 12:38:25 +0000"
+    "title": "Double Your Host Memory Without Buying Another DIMM",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/double-host-memory-without-buying-dimm/",
+    "date": "Tue, 15 Dec 2026 18:36:25 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "Get the Green Light for VMware Explore 2027: Your Ready-to-Send Justification Kit",
-    "link": "https://blogs.vmware.com/explore/convince-your-manager/",
-    "date": "Mon, 14 Dec 2026 12:00:00 +0000"
+    "source": "veeam_intel",
+    "title": "A “Bug Bounty” demand after an ARTEX-enabled attack is extortion",
+    "link": "https://www.veeam.com/blog/artex-bug-bounty-extortion.html",
+    "date": "Tue, 15 Dec 2026 18:39:33 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "Self-service, more platforms, one console: what’s new for service providers in Veeam Data Platform v13.2 and Veeam Service Provider Console v9.4",
+    "link": "https://www.veeam.com/blog/veeam-service-provider-console-v9-4.html",
+    "date": "Tue, 15 Dec 2026 14:29:41 +0000"
   },
   {
     "source": "veeam_intel",
     "title": "It’s that time of year again! Nominations for the Vanguard program are now open",
     "link": "https://www.veeam.com/blog/veeam-vanguard-2027-applications.html",
     "date": "Mon, 14 Dec 2026 07:00:00 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Keep your agents close, your data closer: 5 resolutions for data & AI trust in 2027",
-    "link": "https://www.veeam.com/blog/data-ai-trust-resolutions-2027.html",
-    "date": "Fri, 11 Dec 2026 16:50:40 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Microsoft + Veeam: Building Microsoft 365 resilience for the AI Era",
-    "link": "https://www.veeam.com/blog/microsoft-veeam-microsoft-365-resilience.html",
-    "date": "Fri, 11 Dec 2026 16:23:18 +0000"
   },
   {
     "source": "hackerrank",
