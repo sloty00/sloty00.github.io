@@ -19,6 +19,12 @@
   },
   {
     "source": "sophos_ops",
+    "title": "Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity",
+    "link": "https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity",
+    "date": "Wed, 16 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_ops",
     "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
     "link": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
     "date": "Wed, 09 Dec 2026 00:00:00 GMT"
@@ -30,28 +36,28 @@
     "date": "Thu, 03 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "sophos_ops",
-    "title": "From assistance to authority: A CISO playbook on AI governance",
-    "link": "https://www.sophos.com/en-us/blog/from-assistance-to-authority-a-ciso-playbook-on-ai-governance",
-    "date": "Tue, 17 Nov 2026 00:00:00 GMT"
+    "source": "aws_news",
+    "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+    "date": "Wed, 16 Dec 2026 17:58:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-    "date": "Tue, 15 Dec 2026 22:56:00 GMT"
+    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+    "date": "Wed, 16 Dec 2026 17:13:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Private CA now supports synchronous issuance and higher request rates",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
-    "date": "Tue, 15 Dec 2026 20:00:00 GMT"
+    "title": "AWS Security Hub now includes core capabilities at no additional charge",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+    "date": "Wed, 16 Dec 2026 14:00:00 GMT"
   },
   {
-    "source": "aws_news",
-    "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
-    "date": "Tue, 15 Dec 2026 19:16:00 GMT"
+    "source": "gcp_cloud",
+    "title": "Generate more AI videos in Google Vids through January 31",
+    "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+    "date": "Wed, 16 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,28 +72,28 @@
     "date": "Thu, 10 Dec 2026 17:00:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Bringing the Gemini agent to businesses everywhere",
-    "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-    "date": "Wed, 09 Dec 2026 14:30:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "Getting Started with AI infrastructure quickstart in VCF",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
+    "date": "Wed, 16 Dec 2026 17:02:42 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
-    "link": "https://blogs.vmware.com/load-balancing/2026/12/15/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend/",
-    "date": "Tue, 15 Dec 2026 22:41:40 +0000"
+    "title": "Architectural Enhancements in Streaming Data Ingestion: What’s New in Tanzu Greenplum Streaming Server",
+    "link": "https://blogs.vmware.com/tanzu/architectural-enhancements-in-streaming-data-ingestion-whats-new-in-tanzu-greenplum-streaming-server/",
+    "date": "Wed, 16 Dec 2026 12:00:00 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Event-Driven Security Automation: Enhancing Workload Security in the AI Era",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/event-driven-security-automation-enhancing-workload-security-in-the-ai-era/",
-    "date": "Tue, 15 Dec 2026 20:59:55 +0000"
+    "title": "Stretched clusters on VMware Cloud on AWS now run vSAN ESA",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/16/stretched-clusters-on-vmware-cloud-on-aws-now-run-vsan-esa/",
+    "date": "Wed, 16 Dec 2026 10:35:19 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "Double Your Host Memory Without Buying Another DIMM",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/double-host-memory-without-buying-dimm/",
-    "date": "Tue, 15 Dec 2026 18:36:25 +0000"
+    "source": "veeam_intel",
+    "title": "Shadow AI is a data leakage problem",
+    "link": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
+    "date": "Wed, 16 Dec 2026 20:26:18 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "Self-service, more platforms, one console: what’s new for service providers in Veeam Data Platform v13.2 and Veeam Service Provider Console v9.4",
     "link": "https://www.veeam.com/blog/veeam-service-provider-console-v9-4.html",
     "date": "Tue, 15 Dec 2026 14:29:41 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "It’s that time of year again! Nominations for the Vanguard program are now open",
-    "link": "https://www.veeam.com/blog/veeam-vanguard-2027-applications.html",
-    "date": "Mon, 14 Dec 2026 07:00:00 +0000"
   },
   {
     "source": "hackerrank",
