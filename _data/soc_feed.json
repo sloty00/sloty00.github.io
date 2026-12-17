@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-    "date": "Wed, 16 Dec 2026 17:58:00 GMT"
+    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "date": "Wed, 16 Dec 2026 23:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-    "date": "Wed, 16 Dec 2026 17:13:00 GMT"
+    "title": "Amazon Aurora DSQL now supports savepoints",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+    "date": "Wed, 16 Dec 2026 21:55:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Security Hub now includes core capabilities at no additional charge",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-    "date": "Wed, 16 Dec 2026 14:00:00 GMT"
+    "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+    "date": "Wed, 16 Dec 2026 19:58:00 GMT"
   },
   {
     "source": "gcp_cloud",
