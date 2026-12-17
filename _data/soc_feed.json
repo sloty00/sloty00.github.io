@@ -37,6 +37,12 @@
   },
   {
     "source": "aws_news",
+    "title": "Amazon SES now helps identify auto-replies in event notifications",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+    "date": "Thu, 17 Dec 2026 08:00:00 GMT"
+  },
+  {
+    "source": "aws_news",
     "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
     "date": "Wed, 16 Dec 2026 23:00:00 GMT"
@@ -46,12 +52,6 @@
     "title": "Amazon Aurora DSQL now supports savepoints",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
     "date": "Wed, 16 Dec 2026 21:55:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-    "date": "Wed, 16 Dec 2026 19:58:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,21 +73,27 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "Tanzu GemFire Expands Polyglot Connectivity, AI Agent Integration, and Incident Visibility",
+    "link": "https://blogs.vmware.com/tanzu/tanzu-gemfire-expands-polyglot-connectivity-ai-agent-integration-and-incident-visibility/",
+    "date": "Thu, 17 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
+    "title": "vDefendとAviで耐量子計算機暗号（PQC）の緊急性に対応する",
+    "link": "https://blogs.vmware.com/vmware-japan/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
+    "date": "Thu, 17 Dec 2026 05:45:55 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "Getting Started with AI infrastructure quickstart in VCF",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
     "date": "Wed, 16 Dec 2026 17:02:42 +0000"
   },
   {
-    "source": "broadcom_vmware",
-    "title": "Architectural Enhancements in Streaming Data Ingestion: What’s New in Tanzu Greenplum Streaming Server",
-    "link": "https://blogs.vmware.com/tanzu/architectural-enhancements-in-streaming-data-ingestion-whats-new-in-tanzu-greenplum-streaming-server/",
-    "date": "Wed, 16 Dec 2026 12:00:00 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "Stretched clusters on VMware Cloud on AWS now run vSAN ESA",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/16/stretched-clusters-on-vmware-cloud-on-aws-now-run-vsan-esa/",
-    "date": "Wed, 16 Dec 2026 10:35:19 +0000"
+    "source": "veeam_intel",
+    "title": "Can ChatGPT leak your company’s data? What every employee should know",
+    "link": "https://www.veeam.com/blog/can-chatgpt-leak-company-data.html",
+    "date": "Thu, 17 Dec 2026 15:49:44 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "A “Bug Bounty” demand after an ARTEX-enabled attack is extortion",
     "link": "https://www.veeam.com/blog/artex-bug-bounty-extortion.html",
     "date": "Tue, 15 Dec 2026 18:39:33 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Self-service, more platforms, one console: what’s new for service providers in Veeam Data Platform v13.2 and Veeam Service Provider Console v9.4",
-    "link": "https://www.veeam.com/blog/veeam-service-provider-console-v9-4.html",
-    "date": "Tue, 15 Dec 2026 14:29:41 +0000"
   },
   {
     "source": "hackerrank",
