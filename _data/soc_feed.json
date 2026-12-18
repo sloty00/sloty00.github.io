@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
+    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+    "date": "Fri, 18 Dec 2026 16:00:00 GMT"
+  },
+  {
+    "source": "aws_news",
+    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+    "date": "Fri, 18 Dec 2026 04:15:00 GMT"
+  },
+  {
+    "source": "aws_news",
     "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
     "date": "Thu, 17 Dec 2026 22:56:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-    "date": "Thu, 17 Dec 2026 22:00:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-    "date": "Thu, 17 Dec 2026 21:10:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,21 +73,27 @@
   },
   {
     "source": "broadcom_vmware",
-    "title": "Hands-On with VMware HyperArmor: New Lab Now Available!",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/17/hands-on-vmware-hyperarmor-new-lab-now-available/",
-    "date": "Thu, 17 Dec 2026 22:40:40 +0000"
+    "title": "VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/18/vcf-9-1-vpc-networking-part-6-the-vpc-north-south-firewall-and-its-coverage/",
+    "date": "Fri, 18 Dec 2026 13:07:50 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "Tanzu GemFire Expands Polyglot Connectivity, AI Agent Integration, and Incident Visibility",
-    "link": "https://blogs.vmware.com/tanzu/tanzu-gemfire-expands-polyglot-connectivity-ai-agent-integration-and-incident-visibility/",
-    "date": "Thu, 17 Dec 2026 12:00:00 +0000"
+    "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
+    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
+    "date": "Fri, 18 Dec 2026 13:00:00 +0000"
   },
   {
     "source": "broadcom_vmware",
-    "title": "vDefendとAviで耐量子計算機暗号（PQC）の緊急性に対応する",
-    "link": "https://blogs.vmware.com/vmware-japan/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
-    "date": "Thu, 17 Dec 2026 05:45:55 +0000"
+    "title": "Data Orchestration in the Age of Agentic AI Using Tanzu Data Flow",
+    "link": "https://blogs.vmware.com/tanzu/data-orchestration-in-the-age-of-agentic-ai-using-tanzu-data-flow/",
+    "date": "Fri, 18 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "source": "veeam_intel",
+    "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
+    "link": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
+    "date": "Fri, 18 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "veeam_intel",
@@ -100,12 +106,6 @@
     "title": "Shadow AI is a data leakage problem",
     "link": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
     "date": "Wed, 16 Dec 2026 20:26:18 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "A “Bug Bounty” demand after an ARTEX-enabled attack is extortion",
-    "link": "https://www.veeam.com/blog/artex-bug-bounty-extortion.html",
-    "date": "Tue, 15 Dec 2026 18:39:33 +0000"
   },
   {
     "source": "hackerrank",
