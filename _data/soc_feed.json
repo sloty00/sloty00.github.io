@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-    "date": "Fri, 18 Dec 2026 16:00:00 GMT"
+    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+    "date": "Fri, 18 Dec 2026 22:43:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-    "date": "Fri, 18 Dec 2026 04:15:00 GMT"
+    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+    "date": "Fri, 18 Dec 2026 19:32:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-    "date": "Thu, 17 Dec 2026 22:56:00 GMT"
+    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+    "date": "Fri, 18 Dec 2026 19:23:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -91,6 +91,12 @@
   },
   {
     "source": "veeam_intel",
+    "title": "Moving to V13.2: Your Veeam Software Appliance questions, answered",
+    "link": "https://www.veeam.com/blog/migrate-to-veeam-software-appliance.html",
+    "date": "Sat, 19 Dec 2026 02:58:25 +0000"
+  },
+  {
+    "source": "veeam_intel",
     "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
     "link": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
     "date": "Fri, 18 Dec 2026 17:00:00 +0000"
@@ -100,12 +106,6 @@
     "title": "Can ChatGPT leak your company’s data? What every employee should know",
     "link": "https://www.veeam.com/blog/can-chatgpt-leak-company-data.html",
     "date": "Thu, 17 Dec 2026 15:49:44 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Shadow AI is a data leakage problem",
-    "link": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
-    "date": "Wed, 16 Dec 2026 20:26:18 +0000"
   },
   {
     "source": "hackerrank",
