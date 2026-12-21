@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-    "date": "Fri, 18 Dec 2026 22:43:00 GMT"
+    "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+    "date": "Mon, 21 Dec 2026 16:06:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-    "date": "Fri, 18 Dec 2026 19:32:00 GMT"
+    "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+    "date": "Mon, 21 Dec 2026 16:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-    "date": "Fri, 18 Dec 2026 19:23:00 GMT"
+    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+    "date": "Mon, 21 Dec 2026 15:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -91,6 +91,12 @@
   },
   {
     "source": "veeam_intel",
+    "title": "The NSA’s post-quantum advisory applies to your cloud data, too (here’s how Veeam protects it)",
+    "link": "https://www.veeam.com/blog/veeam-data-cloud-post-quantum.html",
+    "date": "Mon, 21 Dec 2026 17:25:03 +0000"
+  },
+  {
+    "source": "veeam_intel",
     "title": "Moving to V13.2: Your Veeam Software Appliance questions, answered",
     "link": "https://www.veeam.com/blog/migrate-to-veeam-software-appliance.html",
     "date": "Sat, 19 Dec 2026 02:58:25 +0000"
@@ -100,12 +106,6 @@
     "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
     "link": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
     "date": "Fri, 18 Dec 2026 17:00:00 +0000"
-  },
-  {
-    "source": "veeam_intel",
-    "title": "Can ChatGPT leak your company’s data? What every employee should know",
-    "link": "https://www.veeam.com/blog/can-chatgpt-leak-company-data.html",
-    "date": "Thu, 17 Dec 2026 15:49:44 +0000"
   },
   {
     "source": "hackerrank",
