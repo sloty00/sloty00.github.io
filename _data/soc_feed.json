@@ -1,6 +1,12 @@
 [
   {
     "source": "sophos_threat",
+    "title": "Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy",
+    "link": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy",
+    "date": "Tue, 22 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_threat",
     "title": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
     "link": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink",
     "date": "Tue, 15 Dec 2026 00:00:00 GMT"
@@ -9,12 +15,6 @@
     "source": "sophos_threat",
     "title": "An Inkling that looped transformers change the game for Mini Thinking Machines",
     "link": "https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines",
-    "date": "Wed, 09 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "sophos_threat",
-    "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
-    "link": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
     "date": "Wed, 09 Dec 2026 00:00:00 GMT"
   },
   {
@@ -55,6 +55,12 @@
   },
   {
     "source": "gcp_cloud",
+    "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+    "date": "Tue, 22 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "source": "gcp_cloud",
     "title": "70 of our most helpful tips and prompts of 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "date": "Mon, 21 Dec 2026 16:00:00 +0000"
@@ -64,12 +70,6 @@
     "title": "Generate more AI videos in Google Vids through January 31",
     "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
     "date": "Wed, 16 Dec 2026 17:00:00 +0000"
-  },
-  {
-    "source": "gcp_cloud",
-    "title": "Gemini Decision 2: A frontier decision model",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "date": "Tue, 15 Dec 2026 21:00:00 +0000"
   },
   {
     "source": "broadcom_vmware",
