@@ -37,21 +37,27 @@
   },
   {
     "source": "aws_news",
-    "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
-    "date": "Mon, 21 Dec 2026 16:06:00 GMT"
+    "title": "Amazon VPC now supports custom rule limits for individual security groups",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+    "date": "Mon, 21 Dec 2026 23:31:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
-    "date": "Mon, 21 Dec 2026 16:00:00 GMT"
+    "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+    "date": "Mon, 21 Dec 2026 23:12:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
-    "date": "Mon, 21 Dec 2026 15:00:00 GMT"
+    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+    "date": "Mon, 21 Dec 2026 20:25:00 GMT"
+  },
+  {
+    "source": "gcp_cloud",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "date": "Mon, 21 Dec 2026 16:00:00 +0000"
   },
   {
     "source": "gcp_cloud",
@@ -66,10 +72,10 @@
     "date": "Tue, 15 Dec 2026 21:00:00 +0000"
   },
   {
-    "source": "gcp_cloud",
-    "title": "Accurate, robust transcription for real-world audio",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "date": "Thu, 10 Dec 2026 17:00:00 +0000"
+    "source": "broadcom_vmware",
+    "title": "VMware Cloud Foundation における耐量子（ポスト量子）への備え",
+    "link": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-readiness-on-vcf.html",
+    "date": "Tue, 22 Dec 2026 01:16:38 +0000"
   },
   {
     "source": "broadcom_vmware",
@@ -82,12 +88,6 @@
     "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
     "date": "Fri, 18 Dec 2026 13:00:00 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "Data Orchestration in the Age of Agentic AI Using Tanzu Data Flow",
-    "link": "https://blogs.vmware.com/tanzu/data-orchestration-in-the-age-of-agentic-ai-using-tanzu-data-flow/",
-    "date": "Fri, 18 Dec 2026 12:00:00 +0000"
   },
   {
     "source": "veeam_intel",
