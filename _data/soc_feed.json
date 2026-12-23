@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon VPC now supports custom rule limits for individual security groups",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-    "date": "Mon, 21 Dec 2026 23:31:00 GMT"
+    "title": "AWS Account Management now supports self-service account reopening",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+    "date": "Wed, 23 Dec 2026 00:49:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-    "date": "Mon, 21 Dec 2026 23:12:00 GMT"
+    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+    "date": "Tue, 22 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-    "date": "Mon, 21 Dec 2026 20:25:00 GMT"
+    "title": "Amazon Cognito now supports shared managed login branding",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+    "date": "Tue, 22 Dec 2026 19:00:00 GMT"
   },
   {
     "source": "gcp_cloud",
