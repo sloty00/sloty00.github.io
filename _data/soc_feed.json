@@ -19,6 +19,12 @@
   },
   {
     "source": "sophos_ops",
+    "title": "Make yourself small before the holidays",
+    "link": "https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays",
+    "date": "Wed, 23 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "sophos_ops",
     "title": "Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity",
     "link": "https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity",
     "date": "Wed, 16 Dec 2026 00:00:00 GMT"
@@ -30,28 +36,22 @@
     "date": "Wed, 09 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "sophos_ops",
-    "title": "AI and cryptography: What we know, what we don't, and what to do next",
-    "link": "https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do",
-    "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+    "source": "aws_news",
+    "title": "Amazon EC2 M9g instances are now available in additional regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+    "date": "Wed, 23 Dec 2026 16:36:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Account Management now supports self-service account reopening",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
-    "date": "Wed, 23 Dec 2026 00:49:00 GMT"
+    "title": "Amazon EC2 C9g instances are now available in additional regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+    "date": "Wed, 23 Dec 2026 16:26:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-    "date": "Tue, 22 Dec 2026 20:00:00 GMT"
-  },
-  {
-    "source": "aws_news",
-    "title": "Amazon Cognito now supports shared managed login branding",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-    "date": "Tue, 22 Dec 2026 19:00:00 GMT"
+    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+    "date": "Wed, 23 Dec 2026 08:00:06 GMT"
   },
   {
     "source": "gcp_cloud",
