@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon EC2 M9g instances are now available in additional regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-    "date": "Wed, 23 Dec 2026 16:36:00 GMT"
+    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "date": "Wed, 23 Dec 2026 22:23:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon EC2 C9g instances are now available in additional regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
-    "date": "Wed, 23 Dec 2026 16:26:00 GMT"
+    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+    "date": "Wed, 23 Dec 2026 20:37:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
-    "date": "Wed, 23 Dec 2026 08:00:06 GMT"
+    "title": "New AWS experience now places builders in four additional AWS Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+    "date": "Wed, 23 Dec 2026 18:11:00 GMT"
   },
   {
     "source": "gcp_cloud",
@@ -73,6 +73,12 @@
   },
   {
     "source": "broadcom_vmware",
+    "title": "【2026年総括】VCF 9.1.2 / ネイティブ S3 / 耐量子暗号まで — VMware Japan Blog で振り返る次世代プライベートクラウドの進化",
+    "link": "https://blogs.vmware.com/vmware-japan/2026/12/2026-summary.html",
+    "date": "Thu, 24 Dec 2026 01:33:39 +0000"
+  },
+  {
+    "source": "broadcom_vmware",
     "title": "VMware Cloud Foundation における耐量子（ポスト量子）への備え",
     "link": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-readiness-on-vcf.html",
     "date": "Tue, 22 Dec 2026 01:16:38 +0000"
@@ -82,12 +88,6 @@
     "title": "VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage",
     "link": "https://blogs.vmware.com/cloud-foundation/2026/12/18/vcf-9-1-vpc-networking-part-6-the-vpc-north-south-firewall-and-its-coverage/",
     "date": "Fri, 18 Dec 2026 13:07:50 +0000"
-  },
-  {
-    "source": "broadcom_vmware",
-    "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
-    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
-    "date": "Fri, 18 Dec 2026 13:00:00 +0000"
   },
   {
     "source": "veeam_intel",
