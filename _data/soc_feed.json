@@ -49,9 +49,9 @@
   },
   {
     "source": "aws_news",
-    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
-    "date": "Tue, 29 Dec 2026 17:00:13 GMT"
+    "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+    "date": "Tue, 29 Dec 2026 17:10:00 GMT"
   },
   {
     "source": "gcp_cloud",
