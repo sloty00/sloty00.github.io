@@ -37,21 +37,21 @@
   },
   {
     "source": "aws_news",
-    "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
-    "date": "Mon, 28 Dec 2026 18:31:00 GMT"
+    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+    "date": "Tue, 29 Dec 2026 19:50:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
-    "date": "Mon, 28 Dec 2026 15:00:00 GMT"
+    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+    "date": "Tue, 29 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "aws_news",
-    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-    "date": "Thu, 24 Dec 2026 18:09:00 GMT"
+    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+    "date": "Tue, 29 Dec 2026 17:00:13 GMT"
   },
   {
     "source": "gcp_cloud",
